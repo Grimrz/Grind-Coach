@@ -1,0 +1,198 @@
+{
+  "wakeTime": "06:00",
+  "bedTime": "23:00",
+  "leaveForWork": "07:00",
+  "work": {
+    "mon_fri": {
+      "start": "07:30",
+      "end": "18:30"
+    },
+    "sat": {
+      "start": "07:30",
+      "end": "17:30"
+    }
+  },
+  "blocks": {
+    "morning": [
+      {
+        "time": "06:05",
+        "title": "Bible + Prayer",
+        "duration": "10m",
+        "id": "bible_morn",
+        "details": "Pray, then read a short passage. Note one takeaway."
+      },
+      {
+        "time": "06:15",
+        "title": "Workout",
+        "duration": "20m",
+        "id": "workout",
+        "details": "Alternate days: Strength (Mon/Wed/Fri) vs Conditioning (Tue/Thu/Sat)."
+      },
+      {
+        "time": "06:35",
+        "title": "Breakfast",
+        "duration": "20m",
+        "id": "breakfast",
+        "details": "Protein + complex carbs + water. Pack lunch if needed."
+      },
+      {
+        "time": "07:00",
+        "title": "Leave for Work",
+        "duration": "",
+        "id": "leave",
+        "details": "Keys, wallet, phone, water bottle."
+      }
+    ],
+    "midday": [
+      {
+        "time": "12:30",
+        "title": "Lunch Journal",
+        "duration": "5\u201310m",
+        "id": "journal_lunch",
+        "details": "Gratitude (3), mental check-in, quick prayer."
+      }
+    ],
+    "evening_weekday": [
+      {
+        "time": "18:45",
+        "title": "Dinner",
+        "duration": "30m",
+        "id": "dinner",
+        "details": "Balanced plate. Keep it light enough for skating."
+      },
+      {
+        "time": "19:15",
+        "title": "Skating Practice",
+        "duration": "45m",
+        "id": "skate",
+        "details": "Warm-up (5\u201310m), Trick focus (20m), Flow & lines (15m)."
+      },
+      {
+        "time": "20:00",
+        "title": "Reading",
+        "duration": "30m",
+        "id": "read",
+        "details": "Bible + growth book. Consider noting one insight."
+      },
+      {
+        "time": "20:30",
+        "title": "Journal + Prayer",
+        "duration": "10\u201315m",
+        "id": "journal_night",
+        "details": "Wins, struggles, tomorrow focus. Close in prayer."
+      },
+      {
+        "time": "22:30",
+        "title": "Wind-down",
+        "duration": "30m",
+        "id": "winddown",
+        "details": "Stretch, prayer, no screens."
+      },
+      {
+        "time": "23:00",
+        "title": "Sleep",
+        "duration": "~7h",
+        "id": "sleep",
+        "details": "Aim for consistent 11\u20136."
+      }
+    ],
+    "evening_sat": [
+      {
+        "time": "17:45",
+        "title": "Dinner",
+        "duration": "30m",
+        "id": "dinner_sat",
+        "details": "Refuel."
+      },
+      {
+        "time": "18:15",
+        "title": "Skating \u2014 Longer",
+        "duration": "45\u201360m",
+        "id": "skate_long",
+        "details": "Progress session: repetition, film 1\u20132 clips."
+      },
+      {
+        "time": "19:15",
+        "title": "Reading",
+        "duration": "30m",
+        "id": "read_sat",
+        "details": "Bible + growth book."
+      },
+      {
+        "time": "19:45",
+        "title": "Journal + Prayer",
+        "duration": "10\u201315m",
+        "id": "journal_sat",
+        "details": "Recap the week; plan next trick focus."
+      },
+      {
+        "time": "22:30",
+        "title": "Wind-down",
+        "duration": "30m",
+        "id": "winddown_sat",
+        "details": "Stretch, prayer."
+      },
+      {
+        "time": "23:00",
+        "title": "Sleep",
+        "duration": "~7h",
+        "id": "sleep_sat",
+        "details": "Stay consistent."
+      }
+    ],
+    "sunday": [
+      {
+        "time": "06:30",
+        "title": "Bible Study (Deeper)",
+        "duration": "15m",
+        "id": "bible_sun",
+        "details": "Longer passage; use a study guide/video to understand context."
+      },
+      {
+        "time": "Day",
+        "title": "Rest & Family",
+        "duration": "\u2014",
+        "id": "rest_day",
+        "details": "Walk/stretch optional. Keep total \u2018work\u2019 under 20 mins."
+      },
+      {
+        "time": "Evening",
+        "title": "Optional Light Skate/Reading",
+        "duration": "30\u201345m",
+        "id": "light_evening",
+        "details": "Only if it feels good; keep it chill."
+      }
+    ]
+  },
+  "weeklySplit": {
+    "strengthDays": [
+      "Mon",
+      "Wed",
+      "Fri"
+    ],
+    "conditioningDays": [
+      "Tue",
+      "Thu",
+      "Sat"
+    ]
+  },
+  "skating": {
+    "warmup": [
+      "Pushes & carves (2\u20133 mins)",
+      "Manuals/press balance line",
+      "Flat ollies (both stances)"
+    ],
+    "drills": [
+      "Trick of the Week (set in Settings) \u2014 20 mins focused reps",
+      "Link 2 tricks into a line",
+      "End with 5 minutes of flow"
+    ]
+  },
+  "biblePlan": {
+    "suggestion": [
+      "Start with the Gospel of Mark (short, action-focused).",
+      "Add 1 Psalm or 1 chapter of Proverbs on alternating days.",
+      "Write a one-sentence summary after reading."
+    ]
+  }
+}
